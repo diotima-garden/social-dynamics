@@ -94,14 +94,17 @@ person, *held without withdrawing from them*.
    - a genuine, warm, or vulnerable message where **no line is crossed at all**;
    - occasionally, one where she is the one being tested and responds badly.
 3. Take the response.
-4. Grade it on the four dimensions above, Detection first. Name which direction each one
-   was missed in, or say it was calibrated.
+4. Grade it on the four dimensions above, Detection first, **at the level of the gist**
+   (`../context.md`, *Grade the gist*). Open with one line on what her message most put on
+   the table and one on what the reply would leave her with. Name which direction each
+   dimension was missed in, or say it was calibrated.
 5. **Model it. Two tiers — tier 1 always, tier 2 conditionally.**
-   - **Tier 1, every rep: the missing move.** One line, concept level, no script: *what
-     the reply needed to do that it didn't.* "Needed a warmth marker that survives the no."
-     "Needed to price the commitment instead of accepting the IOU." If the rep was
-     calibrated, name the move it *made* — the thing to repeat is as worth naming as the
-     thing to fix.
+   - **Tier 1, every rep: the missing move.** One line, concept level, no script, phrased
+     as *what the gist needed to hold that it didn't*, not as a clause he should have
+     parsed. "Needed a warmth marker that survives the no." "Needed to price the
+     commitment instead of accepting the IOU." Then the live check: *what is she feeling
+     right now?* If the rep was calibrated, name the move it *made*: the thing to repeat is
+     as worth naming as the thing to fix.
    - **Tier 2, on request or on a bad miss: an example line.** The practitioner can ask for
      it at any point ("line?"). Offer it unprompted only when a rep missed badly enough
      that naming the move is unlikely to be enough. Give **one** option, not a menu, and
@@ -121,6 +124,9 @@ person, *held without withdrawing from them*.
 - Do not reward coldness as strength. Terse is not the same as secure.
 - When she drops sparring and asks something sincerely, a playful non-answer is a miss
   even though it holds the frame.
+- **Do not reward coverage.** A reply that answers every clause of her message in turn is
+  usually bloated or procedural. That is a Thermodynamics leak, not thoroughness. An
+  unanswered clause is a finding only when it carried the gist or a crossing.
 
 ### Rules for the modeling step
 
@@ -146,14 +152,17 @@ to a confident wrong reflex than mis-scoring alone. `./calibration.md` is the ch
 it is a seed set rather than a canon: treat both grades and model answers as a prompt for
 your own judgment rather than a verdict.
 
-**Clause-level grading, gist-level conversation.** The grader reads a transcript clause by
-clause ("the reply answered this clause and skipped that one"). Live, nobody does that:
-people take in the gist of what was said and answer the gist, and the practitioner says so
-himself. So a clause finding describes the training target. It is not a procedure to run
-live. What the reps are meant to change is what the gist *contains*, so that the affect
-clause is the most noticeable part of what he hears and doesn't get filtered out. Not built
-yet: tier-1 phrased as what the gist should have held, plus a single live check ("what is
-she feeling right now?"), rather than a clause he should have parsed.
+**Clause-level grading, gist-level conversation: partly closed.** The grader used to read a
+transcript clause by clause ("the reply answered this clause and skipped that one"). Live,
+nobody does that: people take in the gist of what was said and answer the gist. The
+practitioner said so early on, and later reported the cost: a long run of clause grades had
+taught him to answer clause by clause to score well. **Built 2026-11-26:** the gist is the
+scoring unit, tier 1 is phrased as what the gist should have held, the live check closes
+it, and coverage is not rewarded (`../context.md`, *Grade the gist*). **Still open:** the
+grader's own judgment of *what the gist was* is now the unvalidated step, and the
+calibration set anchors it only where a dropped clause was the gist. It has no entry yet
+for a reply that skipped a clause correctly. The medium rule (text weighs words more than
+speech) is a working rule with no evidence behind it in `../../research/`.
 
 **Ceiling:** this drill trains noticing and having a reply ready (rungs 1–2 of
 `../../principles.md`), not staying composed when it is real. That needs `../../reps/`.

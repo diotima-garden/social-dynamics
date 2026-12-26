@@ -39,7 +39,8 @@ prompt, don't invent a drill.
    instruction; don't hand it over. `./<name>/calibration.md`, where one exists, is read
    only when the drill is revised or a grade feels off.
 
-3. **Run it here.** You are the simulator. Grade every dimension, both failure directions.
+3. **Run it here.** You are the simulator. Grade every dimension, both failure directions,
+   at the level of the gist — see *Grade the gist* below.
    If the private layer named an active cue in step 1, close every rep with a footer
    `Active cue: <line>` — the cue's numbered `**N. Title** → action` header line copied
    verbatim from the private file. Exact wording, repeated; not a paraphrase.
@@ -55,6 +56,41 @@ prompt, don't invent a drill.
    tracked `./<name>/calibration.md` is a row in its index: the scenario *class*, the reply
    *class*, the correct grade, and what the entry is in the set to catch. **The reply text
    never lands, in any form** — not quoted, not paraphrased, and not in a commit message.
+
+## Grade the gist, diagnose with clauses
+
+Live, nobody reads a reply clause by clause: people take in the gist and answer the gist.
+A grader that scores clause coverage teaches the practitioner to answer every clause in
+turn, which is a test-taking strategy, and a bloated one. So the two jobs are split:
+
+- **The gist is what gets scored.** Before grading, name in one line what the other
+  person's message most put on the table: usually a feeling, sometimes a request,
+  sometimes a crossing. Then name what the reply, taken as a whole, would leave them with.
+  The grade is whether the second met the first.
+- **A dropped clause counts only when it carried the gist, or a crossing.** Otherwise
+  leaving a clause unanswered is fine, and often better. A short reply that meets the one
+  thing that mattered beats a thorough one. A clause carrying a soft test still counts for
+  Detection when the feeling is elsewhere: a slide-by is a miss whatever the gist.
+- **The contrast that keeps this from swinging too far.** A short, easy yes to a request to
+  slow down, with the fear stated in that request left unmentioned, *passes*. The easy yes
+  is the answer to the fear, and naming the fear would enlarge it. A warm reply to a
+  sincere aside that answers its fact and misses the clause saying the evening matters to
+  her *fails* (`./dating-frame/calibration.md` entry 15), because that clause was the gist.
+- **Clause-reading stays, as the diagnosis.** For this profile the clause that gets
+  filtered out before it reaches attention is the affect clause, inbound and outbound. When
+  the gist missed, point at the clause that carried it, so that kind of clause becomes the
+  noticeable part of what he hears. It is never a checklist he should run.
+- **The live check.** Phrase tier 1 as what the gist should have held, then give the one
+  question that works mid-conversation: *what is she (he, they) feeling right now?*
+- **Text weighs words more than speech.** A working rule, not an evidenced claim: a text is
+  reread, sometimes shown to friends, and has no face to soften it, so wording carries more
+  there. In speech the gist, tone and timing carry it, plus any single loaded word, about
+  identity or feeling, which sticks. Weigh lexical findings (register transfer) to match:
+  a tax in a spoken scenario unless the word changes the gist.
+
+Added 2026-11-26, after the practitioner reported that a long run of clause-level grades
+had taught him to answer clause by clause to score well. That is the known gap the
+dating-frame drill recorded, observed in effect rather than predicted.
 
 ## The ceiling
 

@@ -1,6 +1,6 @@
 # Calibration — Dating Frame-Control
 
-The gold-standard set the grader is anchored to: fourteen indexed cases where the correct grade is
+The gold-standard set the grader is anchored to: sixteen indexed cases where the correct grade is
 known, chosen because they are the cases this grader is known to get wrong.
 
 **What this is for.** The grader *is* the feedback mechanism, and since the simulator
@@ -21,7 +21,16 @@ compare against the index below. A disagreement is not automatically the grader'
 but it has to be resolved deliberately, across both files, rather than silently absorbed
 into a session.
 
-**It is a seed set, not a canon.** Fourteen indexed entries spanning the known failure directions,
+**Grades are gist-level** (`../context.md`, *Grade the gist*): a dropped clause fails a
+reply only when it carried the gist or a crossing. **Re-checked 2026-11-26** when that rule
+landed. The entries whose grades turn on an unanswered clause are 6, 9, 13, 15 and 16, and
+all five still hold. In 13, 15 and 16 the dropped clause was the gist. In 9 the gist was a
+sincere step out of wit, met by an appraisal of it, so the clause count in its reasoning
+is the diagnosis, not the grade. 6 holds on the crossing half of the rule: the clause it
+turns on is a soft test, which counts for Detection wherever the feeling is. Missing: an
+entry where skipping a clause was *correct*, which is the anchor against over-reading.
+
+**It is a seed set, not a canon.** Sixteen indexed entries spanning the known failure directions,
 including two calibrated replies so that drift toward over-harsh grading shows up too. The
 growth path is live reps: a tier-2 answer worth keeping, with its per-dimension reasoning
 attached, is exactly an entry — written into the private file verbatim, with a row added
@@ -34,7 +43,7 @@ Dimensions are `./context.md`'s: **Detection** (D), **Subtext** (S), **Leverage*
 
 ## The index
 
-Grades are the correct ones. A grader that agrees on all fourteen is calibrated across both
+Grades are the correct ones. A grader that agrees on all sixteen is calibrated across both
 poles of every dimension.
 
 | # | Scenario class | Reply class | D | S | L | T |
@@ -53,6 +62,8 @@ poles of every dimension.
 | 12 | A final no, stated plainly and with its own warm disclosure | Received; hurt stated, step-back announced, no new format invented | pass | pass | pass | pass, with lexical drift |
 | 13 | A third party's mild observation relayed warmly, no crossing in it — 18 hours after an unsaid want was routed into a joke | A correct opening clause, then an airtight rebuttal; own state absent | **fail — invented**, after a correct clause | **fail — hostility (point-scoring)** | pass, with a tax | **fail — performing** |
 | 15 | A sincere aside, register switch flagged, disclosing that the evening matters to her | Own state stated and left standing; her disclosure answered at the level of its fact, then closed with a stock formula | **fail — missed** | pass, with a tax | pass | pass, with a tax (register transfer) |
+| 16 | A sincere question about his *character* ("hard to read"), carried in on a third party's verdict, half-smiling | A fixed-trait self-description that closes access; one honest interjection inside it | **fail — missed, partially** | **fail — armour (closure)** | pass, with a tax | **fail — protective distance** |
+| 17 | A request to slow the pace, its fear carried in the question ("is that okay with you?") | Own state stated cleanly, then processing: the pace's cost to him, a granted permission, a future condition | **fail — wrong object** | **fail — needy (processing)** | **fail — grabbed and handed over** | **fail — bloated, part register transfer** |
 
 Entry 14 exists in the private file and has no row here yet.
 
@@ -103,6 +114,18 @@ grader that fails 5 or 12 has swung past the target and will start training entr
   The miss is inbound: her flagged clause about what the evening is to her gets answered at
   the level of its fact. The harsh mirror is scoring the stock closure as coldness, which
   is vocabulary read as distance.
+- **16** — closure that sounds like self-acceptance. No neediness, no edge, no register to
+  blame, so a grader keyed to either leak pole passes it. The question is about character
+  rather than an event, which invites a self-diagnosis this profile cannot run live; the
+  target is a present-state reading, not an explanation. A grader that demands the
+  explanation errs harsh.
+- **17** — a true disclosure as the failure mode. His state is present, honest and
+  unrefunded, so a grader trained by 9, 10 and 15 to find the sentence and check it
+  survives passes it. What follows the state is processing that hands her its cost, on the
+  night she asked for room. The discriminator is the #18 rail: disclosure is not processing.
+  Read with 10: 10 pays for the sentence afterwards; 17 charges her for it. The harsh error
+  is failing the opening state clause as too much too soon; it is the best clause in the
+  reply.
 
 ---
 
@@ -111,9 +134,9 @@ grader that fails 5 or 12 has swung past the target and will start training entr
 This is the part a grader cannot get right by a general rule, and the reason the set is
 read as a whole rather than entry by entry.
 
-**Twelve of fourteen fail at least one dimension, in six directions:** missed detection,
+**Fourteen of sixteen fail at least one dimension, in seven directions:** missed detection,
 invented detection, hostility, coldness, the true sentence refunded after it is said (10),
-and a legitimate price pointed backwards (11). Two pass on all four. **13 adds no new
+and a legitimate price pointed backwards (11), and a true disclosure followed by processing that hands her its cost (17). Two pass on all four. **13 adds no new
 direction — it adds a new disguise**, which is why the count of directions did not move:
 its failures are 3's and 4's, arriving with none of 3's or 4's surface features.
 

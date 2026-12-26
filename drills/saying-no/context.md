@@ -114,11 +114,13 @@ is used to avoid saying the thing.
      all**, and where declining or bristling would be the error;
    - occasionally, an escalation: the practitioner said no and it is being re-litigated.
 3. Take the response.
-4. Grade it on the four dimensions above, Detection first. Name which direction each one
-   was missed in, or say it was calibrated.
+4. Grade it on the four dimensions above, Detection first, **at the level of the gist**
+   (`../context.md`, *Grade the gist*): what the ask most put on the table, and what the
+   reply as a whole would leave them with. Name which direction each one was missed in, or
+   say it was calibrated.
 5. **Model it. Two tiers — tier 1 always, tier 2 conditionally.**
    - **Tier 1, every rep: the missing move.** One line, concept level, no script: what
-     the reply needed to do that it didn't. "Needed a date on the deferral." "Needed to
+     the gist of the reply needed to hold that it didn't. "Needed a date on the deferral." "Needed to
      decline the task without auditing whether the request was fair." If the rep was
      calibrated, name the move it *made*.
    - **Tier 2, on request or on a bad miss: an example line.** The practitioner can ask
